@@ -1,0 +1,5 @@
+{
+  "name": "SVG Tablet Display",
+  "description": "A React application that renders a detailed SVG of a Samsung tablet, showcasing its screen and hardware elements with a sleek design.",
+  "requestFramePermissions": []
+}
